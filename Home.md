@@ -4,6 +4,8 @@ Welcome to the ED-038-SMEMA-Interface wiki!
 
 ## Upstream SMEMA 14 Contact Wiring Pin Out
 
+'Upstream' refers to the connection of the machine you are connecting to. So from the perspective of the machine you are connecting to.
+
 | Brainboxes ED-038 | 5-30v Supply | SMEMA 14 Contact | Use              |   | Colour | 
 | ----------------- | ------------ | ---------------- | ---------------- | - |------- |
 | NO 0              |              | 1                | Machine Ready    | + | White  |
