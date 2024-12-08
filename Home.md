@@ -44,3 +44,11 @@ _The colour coding is not important and is not an industry standard but is used 
 * [SMEMA Male Dongles](https://www.4ir.uk/products/smema-male-to-rj12-male-dongles/)
 * [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
 
+## Power Supply
+
+### Quick start Recipes
+
+* [MultiPlug.Ext.SMEMA.json](https://github.com/Industry4/ED-038-SMEMA-Interface/blob/main/docs/recipes/MultiPlug.Ext.SMEMA.json)
+* [MultiPlug.Ext.Brainboxes](https://github.com/Industry4/ED-038-SMEMA-Interface/blob/main/docs/recipes/MultiPlug.Ext.Brainboxes.json)
+* [MultiPlug.Ext.Network.SSDP](https://github.com/Industry4/ED-038-SMEMA-Interface/blob/main/docs/recipes/MultiPlug.Ext.Network.SSDP.json)
+
