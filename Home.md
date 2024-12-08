@@ -63,13 +63,16 @@ The same software that is used to operate our [SMEMA Ethernet Adaptor](https://w
 10. Click 'Deploy' at the top of the screen.
 11. Navigate to **/extensions/multiplug.ext.brainboxes/** A Device with a IP Address of 0.0.0.0 should be displayed. Delete the other other device that has been discovered, but remember the IP Address.
 12. Change this to the IP Address of the ED-038
+
 ![image](https://github.com/user-attachments/assets/e2673d1c-976f-42b7-ba3b-8d7a1534a986)
 13. Save
 13. Click 'Deploy Pending'
 14. Click Connect
+
 ![image](https://github.com/user-attachments/assets/cd6d19bc-552a-42b3-9f3b-da2dcaa03c70)
 15. If a connection doesn't occur trying restarting MultiPlug by navigating to **/settings/**
 16. Navigate to /apps/multiplug.ext.smema/ipc-smema-9851-monitor/ to change the Interlocks.
+
 ![image](https://github.com/user-attachments/assets/a6a13533-3e43-4a51-8363-cada66615aff)
 
 
