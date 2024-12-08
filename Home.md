@@ -51,7 +51,7 @@ _The colour coding is not important and is not an industry standard but is used 
 The same software that is used to operate our [SMEMA Ethernet Adaptor](https://www.smema-ethernet-adaptor.info) can run on a Windows PC and that can connect to the ED-038 remotely via Ethernet.
 
 ### How? - Here's How
-1.  Download MultiPlug
+1.  [Download](https://www.multiplug.app) MultiPlug for Windows
 2. Within MultiPlug, navigate to **/extensions/multiplug.ext.nuget/**
 3. Install the Extensions: MultiPlug.Ext.SMEMA, MultiPlug.Ext.Brainboxes and MultiPlug.Ext.Network.SSDP
 4. Restart MultiPlug
