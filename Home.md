@@ -61,7 +61,7 @@ The same software that is used to operate our [SMEMA Ethernet Adaptor](https://w
 8. Sideload by navigating to **/extensions/multiplug.ext.recipe.file/sideload/**
 9. Then 'Push to MultiPlug' **/extensions/multiplug.ext.recipe.file/**
 10. Click 'Deploy' at the top of the screen.
-11. A Device with a IP Address of 0.0.0.0 should be displayed. Delete the other other device that has been discovered, but remember the IP Address.
+11. Navigate to **/extensions/multiplug.ext.brainboxes/** A Device with a IP Address of 0.0.0.0 should be displayed. Delete the other other device that has been discovered, but remember the IP Address.
 12. Change this to the IP Address of the ED-038
 ![image](https://github.com/user-attachments/assets/e2673d1c-976f-42b7-ba3b-8d7a1534a986)
 13. Save
