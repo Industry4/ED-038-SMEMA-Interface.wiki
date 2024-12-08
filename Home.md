@@ -26,3 +26,21 @@ _The colour coding is not important and is not an industry standard but is used 
 * [SMEMA Male Dongles](https://www.4ir.uk/products/smema-male-to-rj12-male-dongles/)
 * [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
 
+## Downstream SMEMA 14 Contact Wiring Pin Out
+
+'Downstream' refers to the connection of the machine you are connecting to. So from the perspective of the machine you are connecting to. You connect this to the machine's Downstream SMEMA connection.
+
+| Brainboxes ED-038 | 5-30v Supply | SMEMA 14 Contact | Use              |   | Colour | 
+| ----------------- | ------------ | ---------------- | ---------------- | - |------- |
+|                   | Connected    | 1                | Machine Ready    | + | White  |
+| DIO 2             |              | 2                | Machine Ready    | - | Blue   |
+| NO 1              |              | 3                | Good Board Ready | + | Green  |
+| COM 1             |              | 4                | Good Board Ready | - | Yellow |
+| NO 2              |              | 7                | Bad Board Ready  | + | Red    |
+| COM 2             |              | 8                | Bad Board Ready  | - | Black  |
+
+_The colour coding is not important and is not an industry standard but is used for the cables we supply:_
+
+* [SMEMA Male Dongles](https://www.4ir.uk/products/smema-male-to-rj12-male-dongles/)
+* [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
+
