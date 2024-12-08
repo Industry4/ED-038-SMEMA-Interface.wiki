@@ -3,7 +3,8 @@ We demonstrate the use of a [Brainboxes ED-038](https://www.smartfactorydirect.c
 
 If you require a all-in-one solution the [SMEMA Ethernet Adaptor](https://www.smema-ethernet-adaptor.info) and the [SMEMA Hermes Adaptor](https://www.the-hermes-standard-smema-adaptor.info/) will do this job. The Brainboxes ED-038 can operate without our Software and bespoke software can be created to communicate with it directly.
 
-![image](https://github.com/user-attachments/assets/6244787d-97db-4d2e-b709-4e53b408edc7)
+![image](https://github.com/user-attachments/assets/c7673876-e257-4a67-a0be-86c4dee77184)
+
 
 ## Power Supply
 The Brainboxes ED-038 requires a power supply of 5-30v. The SMEMA specification operates _up-to_ 30v. So you can choose any voltage power supply between 5 and 30 voltage.
