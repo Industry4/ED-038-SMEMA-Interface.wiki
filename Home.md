@@ -86,3 +86,7 @@ The same software that is used to operate our [SMEMA Ethernet Adaptor](https://w
 * [AllRecipes.json](https://raw.githubusercontent.com/Industry4/ED-038-SMEMA-Interface/refs/heads/main/docs/recipes/AllRecipes.json)
 
 _Right click and use Save link as_
+
+## Installation Support
+* Contact us at hello@4IR.UK
+
