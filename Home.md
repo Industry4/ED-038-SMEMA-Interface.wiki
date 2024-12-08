@@ -7,7 +7,7 @@ If you require a all-in-one solution the [SMEMA Ethernet Adaptor](https://www.sm
 
 
 ## Power Supply
-The Brainboxes ED-038 requires a power supply of 5-30v. The SMEMA specification operates _up-to_ 30v. So you can choose any voltage power supply between 5 and 30 voltage.
+The Brainboxes ED-038 requires a power supply of 5-30v. The SMEMA specification operates _up-to_ 30v. So you can choose any voltage power supply between 5 and 30 voltage and use this power supply for both the ED-038 and SMEMA signals.
 
 ## Downstream SMEMA 14 Contact Wiring Pin Out
 
