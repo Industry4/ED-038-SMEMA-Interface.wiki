@@ -45,6 +45,27 @@ _The colour coding is not important and is not an industry standard but is used 
 * [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
 
 ## Software
+* Brainboxes [offers a SDK](https://www.brainboxes.com/faq/how-do-i-install-the-brainboxesio-net-api) to create your own software to control their I/O devices.
+
+### Using MultiPlug and MultiPlug Extensions
+The same software that is used to operate our [SMEMA Ethernet Adaptor](https://www.smema-ethernet-adaptor.info) can run on a Windows PC and that can connect to the ED-038 remotely via Ethernet.
+
+### How? - Here's How
+1.  Download MultiPlug
+2. Within MultiPlug, navigate to **/extensions/multiplug.ext.nuget/**
+3. Install the Extensions: MultiPlug.Ext.SMEMA, MultiPlug.Ext.Brainboxes and MultiPlug.Ext.Network.SSDP
+4. Restart MultiPlug
+5. The Extensions will have to be Enabled and Started from the location **/settings/extensions/**
+6. You can then apply some quick start Recipes (Recipes are the settings)
+7. Sideload the Recipes before (you can use AllRecipes.json as it contains all 3) **/extensions/multiplug.ext.recipe.file/sideload/**
+8. Sideload by navigating to **/extensions/multiplug.ext.recipe.file/sideload/**
+9. Then 'Push to MultiPlug' **/extensions/multiplug.ext.recipe.file/**
+10. Click 'Deploy' at the top of the screen.
+11. A Device with a IP Address of 0.0.0.0 should be displayed. Change this to the IP Address of the ED-038
+12. Save
+13. Click 'Deploy Pending'
+14. Click Connect
+15. If a connection doesn't occur trying restarting MultiPlug by navigating to **/settings/**
 
 ### Quick start Recipes
 
