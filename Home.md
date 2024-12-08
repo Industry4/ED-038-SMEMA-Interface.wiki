@@ -2,3 +2,19 @@ Welcome to the ED-038-SMEMA-Interface wiki!
 
 ![image](https://github.com/user-attachments/assets/6244787d-97db-4d2e-b709-4e53b408edc7)
 
+## Upstream SMEMA 14 Contact Wiring Pin Out
+
+| Brainboxes ED-038 | 5-30v Supply | SMEMA 14 Contact | Use              |   | Colour | 
+| ----------------- | ------------ | ---------------- | ---------------- | - |------- |
+| NO 0              |              | 1                | Machine Ready    | + | White  |
+| COM 0             |              | 2                | Machine Ready    | - | Blue   |
+|                   | Yes          | 3                | Good Board Ready | + | Green  |
+| DIO 0             |              | 4                | Good Board Ready | - | Yellow |
+|                   | Yes          | 7                | Bad Board Ready  | + | Red    |
+| DIO 1             |              | 8                | Bad Board Ready  | - | Black  |
+
+_The colour coding is not important and is not an industry standard but is used for the cables we supply:_
+
+* [SMEMA Male Dongles](https://www.4ir.uk/products/smema-male-to-rj12-male-dongles/)
+* [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
+
