@@ -90,3 +90,9 @@ _Right click and use Save link as_
 ## Installation Support
 * Contact us at hello@4IR.UK
 
+## Brainboxes Documents and Support
+* [Brainboxes Support](https://www.brainboxes.com/faq)
+* [ED-038 Datasheet](https://www.brainboxes.com/files/catalog/product/ED/ED-038/documents/ED-038-datasheet.pdf)
+* [ED Range Manual](https://www.brainboxes.com/files/catalog/product/ED/ED-038/documents/ED%20Range%20Manual.pdf)
+
+
