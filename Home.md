@@ -49,5 +49,5 @@ _The colour coding is not important and is not an industry standard but is used 
 ### Quick start Recipes
 
 * [MultiPlug.Ext.SMEMA.json](https://raw.githubusercontent.com/Industry4/ED-038-SMEMA-Interface/refs/heads/main/docs/recipes/MultiPlug.Ext.SMEMA.json)
-* [MultiPlug.Ext.Brainboxes](https://raw.githubusercontent.com/Industry4/ED-038-SMEMA-Interface/refs/heads/main/docs/recipes/MultiPlug.Ext.Brainboxes.json)
+* [MultiPlug.Ext.Brainboxes.json](https://raw.githubusercontent.com/Industry4/ED-038-SMEMA-Interface/refs/heads/main/docs/recipes/MultiPlug.Ext.Brainboxes.json)
 * [MultiPlug.Ext.Network.SSDP](https://raw.githubusercontent.com/Industry4/ED-038-SMEMA-Interface/refs/heads/main/docs/recipes/MultiPlug.Ext.Network.SSDP.json)
