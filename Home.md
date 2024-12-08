@@ -57,7 +57,7 @@ The same software that is used to operate our [SMEMA Ethernet Adaptor](https://w
 4. Restart MultiPlug
 5. The Extensions will have to be Enabled and Started from the location **/settings/extensions/**
 6. You can then apply some quick start Recipes (Recipes are the settings)
-7. Sideload the Recipes below (you can use AllRecipes.json as it contains all 3) **/extensions/multiplug.ext.recipe.file/sideload/**
+7. Sideload the Recipes [below](#quick-start-recipes) (you can use AllRecipes.json as it contains all 3) **/extensions/multiplug.ext.recipe.file/sideload/**
 8. Sideload by navigating to **/extensions/multiplug.ext.recipe.file/sideload/**
 9. Then 'Push to MultiPlug' **/extensions/multiplug.ext.recipe.file/**
 10. Click 'Deploy' at the top of the screen.
