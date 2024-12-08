@@ -10,9 +10,9 @@ Welcome to the ED-038-SMEMA-Interface wiki!
 | ----------------- | ------------ | ---------------- | ---------------- | - |------- |
 | NO 0              |              | 1                | Machine Ready    | + | White  |
 | COM 0             |              | 2                | Machine Ready    | - | Blue   |
-|                   | Yes          | 3                | Good Board Ready | + | Green  |
+|                   | Connected    | 3                | Good Board Ready | + | Green  |
 | DIO 0             |              | 4                | Good Board Ready | - | Yellow |
-|                   | Yes          | 7                | Bad Board Ready  | + | Red    |
+|                   | Connected    | 7                | Bad Board Ready  | + | Red    |
 | DIO 1             |              | 8                | Bad Board Ready  | - | Black  |
 
 _The colour coding is not important and is not an industry standard but is used for the cables we supply:_
