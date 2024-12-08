@@ -48,7 +48,7 @@ _The colour coding is not important and is not an industry standard but is used 
 * Brainboxes [offers a SDK](https://www.brainboxes.com/faq/how-do-i-install-the-brainboxesio-net-api) to create your own software to control their I/O devices.
 
 ### Using MultiPlug and MultiPlug Extensions
-The same software that is used to operate our [SMEMA Ethernet Adaptor](https://www.smema-ethernet-adaptor.info) can run on a Windows PC and that can connect to the ED-038 remotely via Ethernet.
+The same software that is used to operate our [SMEMA Ethernet Adaptor](https://www.smema-ethernet-adaptor.info) can run on a Windows PC and can connect to the ED-038 remotely via Ethernet.
 
 ### How? - Here's How
 1.  [Download](https://www.multiplug.app) MultiPlug for Windows
