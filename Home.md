@@ -62,6 +62,9 @@ The same software that is used to operate our [SMEMA Ethernet Adaptor](https://w
 9. Then 'Push to MultiPlug' **/extensions/multiplug.ext.recipe.file/**
 10. Click 'Deploy' at the top of the screen.
 11. A Device with a IP Address of 0.0.0.0 should be displayed. Change this to the IP Address of the ED-038
+![image](https://github.com/user-attachments/assets/e2673d1c-976f-42b7-ba3b-8d7a1534a986)
+
+![image](https://github.com/user-attachments/assets/cd6d19bc-552a-42b3-9f3b-da2dcaa03c70)
 12. Save
 13. Click 'Deploy Pending'
 14. Click Connect
