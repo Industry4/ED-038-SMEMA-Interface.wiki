@@ -1,4 +1,6 @@
-Welcome to the ED-038-SMEMA-Interface wiki!
+We demonstrate the use of a [Brainboxes ED-038](https://www.smartfactorydirect.com/brainboxes-ed-038) with a remote Ethernet connection to computer running [MultiPlug](https://www.multiplug.app) with Extensions [MultiPlug.Ext.SMEMA](https://github.com/Industry4/MultiPlug.Ext.SMEMA) and [MultiPlug.Ext.Brainboxes](https://github.com/Industry4/MultiPlug.Ext.Brainboxes) to create a remote controllable SMEMA Connection between one or two SMEMA machine(s). [MultiPlug.Ext.Hermes](https://github.com/Industry4/MultiPlug.Ext.Hermes) can be used instead of MultiPlug.Ext.SMEMA for [The Hermes Standard](https://www.the-hermes-standard.info/) connections.
+
+If you require a all-in-one solution the [SMEMA Ethernet Adaptor](https://www.smema-ethernet-adaptor.info) and the [SMEMA Hermes Adaptor](https://www.the-hermes-standard-smema-adaptor.info/) do this job. The Brainboxes ED-038 can operate without our Software and bespoke software can be created to communicate with it directly.
 
 ![image](https://github.com/user-attachments/assets/6244787d-97db-4d2e-b709-4e53b408edc7)
 
