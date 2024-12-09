@@ -74,7 +74,7 @@ The same software that is used to operate our [SMEMA Ethernet Adaptor](https://w
 ![image](https://github.com/user-attachments/assets/cd6d19bc-552a-42b3-9f3b-da2dcaa03c70)
 
 15. If a connection doesn't occur trying restarting MultiPlug by navigating to **/settings/**
-16. Navigate to /apps/multiplug.ext.smema/ipc-smema-9851-monitor/ to change the Interlocks.
+16. Navigate to **/apps/multiplug.ext.smema/ipc-smema-9851-monitor/** to change the Interlocks.
 
 ![image](https://github.com/user-attachments/assets/a6a13533-3e43-4a51-8363-cada66615aff)
 
